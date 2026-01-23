@@ -1,0 +1,62 @@
+header
+{
+    background-image: url(../imgs/background.svg);
+    background-repeat: no-repeat;
+}
+.header__nav
+{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 150px;
+}
+a{
+    text-decoration: none;
+}
+.nav__links-wr
+{
+    display: flex;
+    gap: 45px;
+    align-items: center;
+}
+.header__links
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #fff;
+}
+.hero__section
+{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+.hero__section-text
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 800;
+    font-size: 64px;
+    text-align: center;
+    color: #fff;
+}
+.hero__section-info
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    text-align: center;
+    color: #fff;
+}
+.hero__section-button
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    text-align: center;
+    color: #0068BF;
+    padding: 10px 40px;
+    max-width: 202px;
+    max-height: 44px;
+    margin-bottom: 550px;
+}

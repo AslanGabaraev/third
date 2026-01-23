@@ -1,0 +1,239 @@
+.story__section
+{
+    background-color: #0068BF;
+    display: flex;
+    flex-direction: column;
+    margin: 100px 170px;
+    padding: 50px 283px;
+    gap: 20px;
+}
+.story__section-text
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    text-align: center;
+    color: #fff;
+}
+.story__section-info
+{
+    font-family: "Montserrat", sans-serif;   
+    font-weight: 500;
+    font-size: 22px;
+    text-align: center;
+    color: #fff;
+}
+
+.tours__section
+{
+    margin: 0 170px;
+}
+.tours__section-upper
+{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+.tours__section-upper-text
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    color: #000;
+}
+.tours__sectiion-descryption
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 22px;
+    color: #000;
+}
+.tours__section-bottom
+{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.tour__block
+{
+    display: flex;
+    gap: 20px;
+}
+.tour__block-info
+{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.tour__block-img
+{
+    max-width: 940px;
+    max-height: 437px;
+}
+.tour__block-date
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+    color: #0068BF;
+}
+.tour__block-text
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    color: #000;
+}
+.tour__block-descrypyption
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    color: #000;
+}
+.tour__time-wr
+{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.tour__time-text
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: #000;
+}
+.tour__time
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 800;
+    font-size: 24px;
+    color: #0068BF;
+}
+.tour__donate-wr
+{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.tour__donate-text
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: #000;
+}
+.tour__donate
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 800;
+    font-size: 24px;
+    color: #0068BF;
+}
+.tour__block-button
+{
+    padding: 10px 40px;
+    max-width: 200px;
+    max-height: 44px;
+    background-color: #0068BF;
+    font-weight: 600;
+    font-size: 20px;
+    text-align: center;
+    color: #fff;
+}
+
+.active__tour-section
+{
+    margin: 100px 170px;
+}
+.active__tour-text
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    color: #000;
+}
+.active__tour-cards
+{
+    display: flex;
+    gap: 20px;
+}
+.active__tour-card
+{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.active__tour-card-text
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    color: #000;
+}
+
+.organizator__section
+{
+    display: flex;
+    flex-direction: column;
+    margin-left: 170px;
+    margin-right: 670px;
+}
+.organizator__section-textmain
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    color: #000;
+}
+.organizator__section-text
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 26px;
+    color: #000;
+}
+.organizator__section-descryption
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    color: #000;
+}
+
+.question__section
+{
+    display: flex;
+    flex-direction: column;
+    margin: 100px 170px;
+}
+.question__section-text
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    color: #000;
+}
+.question__section-info-wr
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 32px;
+    color: #000;
+}
+.question__section-info-text
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 32px;
+    color: #000;
+}
+.question__section-info-descryption
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+    color: #000;
+}
