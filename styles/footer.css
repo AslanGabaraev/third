@@ -1,0 +1,15 @@
+footer
+{
+    display: flex;
+    justify-content: space-around;
+    background-color:#0068BF;
+    padding: 50px 195px 50px 170px;
+    align-items: center;
+}
+.footer__descryption
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    color: #fff;
+}

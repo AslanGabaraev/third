@@ -55,6 +55,13 @@
     flex-direction: column;
     gap: 50px;
 }
+.tours__section-text
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    color: #000;
+}
 .tour__block
 {
     display: flex;
@@ -215,13 +222,23 @@
     font-weight: 700;
     font-size: 48px;
     color: #000;
+    margin-bottom: 50px;
+}
+.question__section-lower-box
+{
+    display: flex;
+    gap: 20px;
 }
 .question__section-info-wr
 {
-    font-family: "Montserrat", sans-serif;
-    font-weight: 500;
-    font-size: 32px;
-    color: #000;
+    display: flex;
+    flex-direction: column;
+    gap: 57px;
+}
+.question__section-info
+{
+    display: flex;
+    gap: 100px;
 }
 .question__section-info-text
 {
@@ -236,4 +253,76 @@
     font-weight: 300;
     font-size: 20px;
     color: #000;
+}
+.question__section-info-contacts-number-text
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: #000;
+}
+.question__section-info-contacts-linktext
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: #000;
+}
+.question__section-info-contacts-number
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    color: #0068BF;
+}
+.question__section-info-form
+{
+    background-color: #0068BF;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px;
+}
+.question__section-info-form-buttons
+{
+    display: flex;
+    align-items: center;
+}
+.question__section-info-form-text
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    color: #fff;
+}
+.question__section-form-input
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: #949494;
+    padding: 15px 631px 15px 140px;
+}
+.question__section-info-form-button
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    text-align: center;
+    color: #0068BF;
+    padding: 10px 40px;
+    margin-right: 88px;
+}
+.question__section-info-form-button-text
+{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    color: #fff;
+}
+.question__section-form-checkbox
+{
+    width: 25px;
+    height: 25px;
+    margin-right: 9px;
 }
