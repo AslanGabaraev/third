@@ -6,10 +6,17 @@ footer
     padding: 50px 195px 50px 170px;
     align-items: center;
 }
+
 .footer__descryption
 {
     font-family: "Montserrat", sans-serif;
     font-weight: 400;
     font-size: 14px;
     color: #fff;
+}
+
+.footer__img
+{
+    height: max-content;
+    width: max-content;
 }

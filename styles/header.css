@@ -1,23 +1,31 @@
-header
+.header
 {
     background-image: url(../imgs/background.svg);
     background-repeat: no-repeat;
 }
+
 .header__nav
 {
     display: flex;
     justify-content: space-around;
     margin-bottom: 150px;
 }
-a{
-    text-decoration: none;
+
+a{text-decoration: none;}
+
+.header__img
+{
+    height: max-content;
+    width: max-content;
 }
+
 .nav__links-wr
 {
     display: flex;
     gap: 45px;
     align-items: center;
 }
+
 .header__links
 {
     font-family: "Montserrat", sans-serif;
@@ -25,6 +33,7 @@ a{
     font-size: 16px;
     color: #fff;
 }
+
 .hero__section
 {
     display: flex;
@@ -32,6 +41,7 @@ a{
     gap: 20px;
     align-items: center;
 }
+
 .hero__section-text
 {
     font-family: "Montserrat", sans-serif;
@@ -40,6 +50,7 @@ a{
     text-align: center;
     color: #fff;
 }
+
 .hero__section-info
 {
     font-family: "Montserrat", sans-serif;
@@ -48,6 +59,7 @@ a{
     text-align: center;
     color: #fff;
 }
+
 .hero__section-button
 {
     font-family: "Montserrat", sans-serif;
